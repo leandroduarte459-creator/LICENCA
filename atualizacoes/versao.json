@@ -1,11 +1,11 @@
 {
  "dados": {
-  "emitido": 1795783570,
-  "versao": "1.46.0",
-  "url": "https://raw.githubusercontent.com/leandroduarte459-creator/LICENCA/refs/heads/main/atualizacoes/Atualizacao_v1.46.0.zip",
-  "sha256": "5cdf08f78a642501bc78ddd029005e0407d51fa0280eafe6687d3e0714e7e5cb",
-  "tamanho": 1476176,
-  "notas": "Cupom e etiquetas se ajustam sozinhos à impressora; ajuste fino salvo no computador."
+  "emitido": 1796035696,
+  "versao": "1.47.0",
+  "url": "https://raw.githubusercontent.com/leandroduarte459-creator/LICENCA/refs/heads/main/atualizacoes/Atualizacao_v1.47.0.zip",
+  "sha256": "865b192d49675f27882ec33df614ee1b083e124765336cfe618624da42d7d1e2",
+  "tamanho": 1482906,
+  "notas": "O caixa não trava quando a NFC-e dá erro: a venda sai sem nota e a NFC-e fica pendente para corrigir e emitir."
  },
- "assinatura": "pGsQtbs3sEGPh3TsTJVGl+/tofe8Q6L13TcDhdIzWkOvSuxvmZAGFydlolcHIMsf+A6C18d60pgDLFB9C2YbDA=="
+ "assinatura": "cDP7PhAtrJsep/oROMSages5eXYZfS3xGxRYKQKV4C0UgiWI88jQBUeb2/sRGBbRnyL9TD7rWHGBuO1XL4ofDg=="
 }
