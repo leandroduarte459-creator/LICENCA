@@ -1,11 +1,11 @@
 {
  "dados": {
-  "emitido": 1796035696,
-  "versao": "1.47.0",
-  "url": "https://raw.githubusercontent.com/leandroduarte459-creator/LICENCA/refs/heads/main/atualizacoes/Atualizacao_v1.47.0.zip",
-  "sha256": "865b192d49675f27882ec33df614ee1b083e124765336cfe618624da42d7d1e2",
-  "tamanho": 1482906,
-  "notas": "O caixa não trava quando a NFC-e dá erro: a venda sai sem nota e a NFC-e fica pendente para corrigir e emitir."
+  "emitido": 1796071761,
+  "versao": "1.47.1",
+  "url": "https://raw.githubusercontent.com/leandroduarte459-creator/LICENCA/refs/heads/main/atualizacoes/Atualizacao_v1.47.1.zip",
+  "sha256": "e9ff1f57ad6302c1b605d8df8d3ed49b657659552b4d93de5af31a4b2898af36",
+  "tamanho": 1483579,
+  "notas": "NF-e: destinatário não contribuinte e venda presencial com entrega no estado (operação interna)."
  },
- "assinatura": "cDP7PhAtrJsep/oROMSages5eXYZfS3xGxRYKQKV4C0UgiWI88jQBUeb2/sRGBbRnyL9TD7rWHGBuO1XL4ofDg=="
+ "assinatura": "vd6nHeXo8l65ZIk1HR+Yl5tpti05GOeKD3ChUfTsXbfyu8ZvRA4rbscI8Ssthdne+GVJk0n55U+GDE1BGz4qAg=="
 }
