@@ -1,0 +1,11 @@
+{
+ "dados": {
+  "emitido": 1796123241,
+  "versao": "1.47.2",
+  "url": "https://raw.githubusercontent.com/leandroduarte459-creator/LICENCA/refs/heads/main/atualizacoes/Atualizacao_v1.47.2.zip",
+  "sha256": "35501dc0c638b8e4cd003f8d900207c82200d17ae756c97a2cb6aa870638c962",
+  "tamanho": 1484081,
+  "notas": "MDF-e com o campo CIOT; NF-e com não contribuinte e venda presencial."
+ },
+ "assinatura": "1xhbjfPYMd6on1OJbLcab+a3nNfSxfUAnIUTkeQW/+cW9K8LISU8b4YB/TGB0hVpWsysdBmmC1EqTDeoY3z/DA=="
+}
