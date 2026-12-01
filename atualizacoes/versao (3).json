@@ -1,0 +1,11 @@
+{
+ "dados": {
+  "emitido": 1796136156,
+  "versao": "1.47.5",
+  "url": "https://raw.githubusercontent.com/leandroduarte459-creator/LICENCA/refs/heads/main/atualizacoes/Atualizacao_v1.47.5.zip",
+  "sha256": "d84b07114fb6378e52114e1ed116a045a7aa6b28f40d70f77e6c6f025ebc6a4e",
+  "tamanho": 1484609,
+  "notas": "Descrição complementar do produto (chassi, motor etc.) sai na NF-e e no DANFE."
+ },
+ "assinatura": "SuVTd1Uw0wPBSwwTSkZ/JVEo3xamH9vWxEQL0Jaj4OsbodNBQjpC/870xUuwimJxPwDNdPZpP8oxmXivNYXhCw=="
+}
