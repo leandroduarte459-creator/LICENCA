@@ -1,11 +1,11 @@
 {
  "dados": {
-  "emitido": 1796138594,
-  "versao": "1.47.7",
-  "url": "https://raw.githubusercontent.com/leandroduarte459-creator/LICENCA/refs/heads/main/atualizacoes/Atualizacao_v1.47.7.zip",
-  "sha256": "198817d6a0441c2e4e992982e4b63ba40ecddcdec7c5a96ea370d725b7670e9e",
-  "tamanho": 1487877,
-  "notas": "MDF-e carga lotacao: pagamento do frete (rejeicao 302)."
+  "emitido": 1796305765,
+  "versao": "1.48.2",
+  "url": "https://raw.githubusercontent.com/leandroduarte459-creator/LICENCA/refs/heads/main/atualizacoes/Atualizacao_v1.48.2.zip",
+  "sha256": "29f919ddc4ae3f149b00c338265fc45505fbb3e73d672ad72ca66e5adea89b48",
+  "tamanho": 1491210,
+  "notas": "Etiquetas: comecar na linha/coluna. Cupom: letra mais forte e ajustavel."
  },
- "assinatura": "EgV96RQflZzlO30NyUJ004QH3R1tGNo7BW2zbToQj+YDTbBjw092S2eqNq2qMq1+ENtvVuBLbYmDWByuzwoeAw=="
+ "assinatura": "2zgB0DdJpFlyvLzOA/W60udM2M9aZOue5ix+zFvBP42pT0gupI6W+fW4e+RHxz0M4ad2R9oSq47scexlWrM2Cg=="
 }
