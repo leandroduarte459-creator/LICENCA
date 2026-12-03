@@ -1,11 +1,11 @@
 {
  "dados": {
-  "emitido": 1796305765,
-  "versao": "1.48.2",
-  "url": "https://raw.githubusercontent.com/leandroduarte459-creator/LICENCA/refs/heads/main/atualizacoes/Atualizacao_v1.48.2.zip",
-  "sha256": "29f919ddc4ae3f149b00c338265fc45505fbb3e73d672ad72ca66e5adea89b48",
-  "tamanho": 1491210,
-  "notas": "Etiquetas: comecar na linha/coluna. Cupom: letra mais forte e ajustavel."
+  "emitido": 1796330845,
+  "versao": "1.48.3",
+  "url": "https://raw.githubusercontent.com/leandroduarte459-creator/LICENCA/refs/heads/main/atualizacoes/Atualizacao_v1.48.3.zip",
+  "sha256": "728b8a8d982c08d5bbd57b37594707fa4d542063a3a5e8c9fed6712d81cd4d00",
+  "tamanho": 1492295,
+  "notas": "Cupom alinhado a esquerda com largura ajustavel; etiqueta escolhendo a posicao na folha."
  },
- "assinatura": "2zgB0DdJpFlyvLzOA/W60udM2M9aZOue5ix+zFvBP42pT0gupI6W+fW4e+RHxz0M4ad2R9oSq47scexlWrM2Cg=="
+ "assinatura": "wR/jamEDeJF/JwAa6REJwhstM5TbS9FOJO86rX325IqP/IWjc94b7q8QBDv/VbY3kcIZqz4CnMYhQOS2Eta1Bw=="
 }
