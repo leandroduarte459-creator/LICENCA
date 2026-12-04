@@ -1,11 +1,11 @@
 {
  "dados": {
-  "emitido": 1796330845,
-  "versao": "1.48.3",
-  "url": "https://raw.githubusercontent.com/leandroduarte459-creator/LICENCA/refs/heads/main/atualizacoes/Atualizacao_v1.48.3.zip",
-  "sha256": "728b8a8d982c08d5bbd57b37594707fa4d542063a3a5e8c9fed6712d81cd4d00",
-  "tamanho": 1492295,
-  "notas": "Cupom alinhado a esquerda com largura ajustavel; etiqueta escolhendo a posicao na folha."
+  "emitido": 1796389417,
+  "versao": "1.48.5",
+  "url": "https://raw.githubusercontent.com/leandroduarte459-creator/LICENCA/refs/heads/main/atualizacoes/Atualizacao_v1.48.5.zip",
+  "sha256": "fdddda123c26bb1fe547a000d44cb78a7ced9b79a5fd47d9d7e5014b59840ab2",
+  "tamanho": 1493120,
+  "notas": "Formas de pagamento: ajuste com sinal de menos e porcentagem."
  },
- "assinatura": "wR/jamEDeJF/JwAa6REJwhstM5TbS9FOJO86rX325IqP/IWjc94b7q8QBDv/VbY3kcIZqz4CnMYhQOS2Eta1Bw=="
+ "assinatura": "ESlDQP1BOv4+1WT+Wxz7PvOczKw2RL04GPvh09YpXLJk4lWAqVbEAlmW0ueB0equSrNACSVcnQ2TX77WX/P4Bw=="
 }
