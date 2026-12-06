@@ -1,11 +1,11 @@
 {
  "dados": {
-  "emitido": 1796395483,
-  "versao": "1.48.7",
-  "url": "https://raw.githubusercontent.com/leandroduarte459-creator/LICENCA/refs/heads/main/atualizacoes/Atualizacao_v1.48.7.zip",
-  "sha256": "d518c3befa4e4b3ecdefb52d00c20066c811afd2d0bf4f5211eeab25860a00de",
-  "tamanho": 1499145,
-  "notas": "Taxa da maquina tambem nas vendas sem maquina escolhida."
+  "emitido": 1796579030,
+  "versao": "1.48.8",
+  "url": "https://raw.githubusercontent.com/leandroduarte459-creator/LICENCA/refs/heads/main/atualizacoes/Atualizacao_v1.48.8.zip",
+  "sha256": "4a1e988f7a05d45baa7886dca20fd9214755f137fe6bab76e867faa9df010a0a",
+  "tamanho": 1496554,
+  "notas": "Forma de pagamento ligada a maquininha"
  },
- "assinatura": "7eaf32BYTNzYvUDVphE2xKuVYqRWi1gMgwlHQoYxGr4mhP2eo3oaTixGFXXOYBeFG7Y3cDigabNQd/lBo6KbAw=="
+ "assinatura": "qET8ncAQkBGY0erqg0AjfXb1Qzj39oucOACzY4lg+nHgm3sn3obNS7MxU3E0bgTxA/7efSQHZxL4HUQs93xwBw=="
 }
