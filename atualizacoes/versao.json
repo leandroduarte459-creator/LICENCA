@@ -1,11 +1,11 @@
 {
  "dados": {
-  "emitido": 1796579030,
-  "versao": "1.48.8",
-  "url": "https://raw.githubusercontent.com/leandroduarte459-creator/LICENCA/refs/heads/main/atualizacoes/Atualizacao_v1.48.8.zip",
-  "sha256": "4a1e988f7a05d45baa7886dca20fd9214755f137fe6bab76e867faa9df010a0a",
-  "tamanho": 1496554,
-  "notas": "Forma de pagamento ligada a maquininha"
+  "emitido": 1796651525,
+  "versao": "1.48.9",
+  "url": "https://raw.githubusercontent.com/leandroduarte459-creator/LICENCA/refs/heads/main/atualizacoes/Atualizacao_v1.48.9.zip",
+  "sha256": "e92fbcaa3b044508f5ed11e7e0b8af2c2b9adf4e0c6d86e7ab5cf3e91f8be9ba",
+  "tamanho": 1496538,
+  "notas": "Correcao do numero da versao"
  },
- "assinatura": "qET8ncAQkBGY0erqg0AjfXb1Qzj39oucOACzY4lg+nHgm3sn3obNS7MxU3E0bgTxA/7efSQHZxL4HUQs93xwBw=="
+ "assinatura": "M1u8zztKzpMwr9+FHHGEHvu+yLoKx22R2Zk+FXis7Eo4rV3tSlkWU/kBKSgvj57ynpli8eUbqH5ksjMM1zXTDg=="
 }
