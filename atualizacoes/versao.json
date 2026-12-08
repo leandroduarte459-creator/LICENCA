@@ -1,11 +1,11 @@
 {
  "dados": {
-  "emitido": 1796651525,
-  "versao": "1.48.9",
-  "url": "https://raw.githubusercontent.com/leandroduarte459-creator/LICENCA/refs/heads/main/atualizacoes/Atualizacao_v1.48.9.zip",
-  "sha256": "e92fbcaa3b044508f5ed11e7e0b8af2c2b9adf4e0c6d86e7ab5cf3e91f8be9ba",
-  "tamanho": 1496538,
-  "notas": "Correcao do numero da versao"
+  "emitido": 1796733697,
+  "versao": "1.49.1",
+  "url": "https://raw.githubusercontent.com/leandroduarte459-creator/LICENCA/refs/heads/main/atualizacoes/Atualizacao_v1.49.1.zip",
+  "sha256": "b3667f465bbfcbb90a244f9285b1f9ec61557bf62a40622da394ac4ab4ac16c4",
+  "tamanho": 1502242,
+  "notas": "Taxa nas vendas antigas e tela com todas as vendas"
  },
- "assinatura": "M1u8zztKzpMwr9+FHHGEHvu+yLoKx22R2Zk+FXis7Eo4rV3tSlkWU/kBKSgvj57ynpli8eUbqH5ksjMM1zXTDg=="
+ "assinatura": "euYXkjt4KF4VvhwDqZxXg2sAjgTT/sU84CBtvzDZYwQ6CEfky9e8+k79lh5lFYcAmqmHK+AHmyL1Fi90Wk+VBg=="
 }
